@@ -1,0 +1,66 @@
+We present here the set of HTTP REST- and linked-data- style APIs that allow the various RO micro services to be integrated into an overall platform.  The APIs are described alongside their respective work packages.
+
+This page collects together links to the various API descriptions.
+
+==RO storage, management and retrieval==
+* API: [[RO API 6|RO API 6]]
+** RO access
+** aggregation
+** annotations
+**In the end, these were all treated as a single API, as they are very much bound up with the RO model and SRS service (otherwise, it would require individual applications to modify RO manifests directly).
+* Service: http://sandbox.wf4ever-project.org/rodl/
+* Code: https://github.com/wf4ever/rodl
+
+==RO evolution==   
+*API: [[RO evolution API|RO evolution API]]
+*Service: http://sandbox.wf4ever-project.org/rodl/
+*https://lists.isoco.net/pipermail/wf4ever-dev/2012-June/000365.html (comments and proposal for development; u:wf4everdev, p:DEV4iso)
+
+==Workflow transformation==
+*API: [[Wf-RO transformation service API|Wf-RO transformation service API]]
+*Service [[Wf-RO transformation service|http://linkeddata4.dia.fi.upm.es:8087/wiki/display/docs/Wf-RO+transformation+service]]
+*Code: https://github.com/wf4ever/wf-ro
+
+==Workflow runner== 
+*API: [[Workflow Runner API|Workflow Runner API]]
+*Service: http://sandbox.wf4ever-project.org/runner/
+*Source: https://github.com/wf4ever/workflow-runner
+
+==Checklist ==
+*API: [[RO checklist evaluation API|RO checklist evaluation API]](wiki page)
+*Service: http://sandbox.wf4ever-project.org/roevaluate/
+*Code: https://github.com/wf4ever/ro-manager/blob/master/src/roweb/
+
+==Stability==
+*API: [[Stability Evaluation API|Stability Evaluation API]]
+*Service: http://sandbox.wf4ever-project.org/decayMonitoring/rest/getStability and http://sandbox.wf4ever-project.org/decayMonitoring/rest/getAnalytics
+*Code: https://github.com/wf4ever/reliability
+
+==Recommender Service==
+*API: [[Recommender Service API|Recommender Service API]]
+*Service: http://sandbox.wf4ever-project.org/epnoiServer/rest/recommender/
+*Code: https://github.com/wf4ever/epnoi
+
+==Workflow Abstraction==
+*API: [[Workflow Indexing API|Workflow Indexing API]]
+*Service: http://sandbox.wf4ever-project.org/wfabstraction/rest/search?process= and http://sandbox.wf4ever-project.org/wfabstraction/rest/recommend?process=
+*Code: https://github.com/wf4ever/WfAbsServices
+
+==Notification API==
+* API: [[Notification API|Notification API]]
+* Service: [http://sandbox.wf4ever-project.org/rodl/]
+* Code: [https://github.com/wf4ever/rodl]
+
+==User Management API==
+*API: [[User Management API|User Management API]]
+*Service: http://sandbox.wf4ever-project.org/rodl/
+*Code: https://github.com/wf4ever/rodl
+
+==Access Control API==
+*API: [[Access Control API|Access Control API]]
+*Service: http://sandbox.wf4ever-project.org/rodl/
+*Code: https://github.com/wf4ever/rodl
+
+See also:
+
+* [http://linkeddata4.dia.fi.upm.es:8087/wiki/display/docs/Showcase+68+-+API+definition+and+implementation]
