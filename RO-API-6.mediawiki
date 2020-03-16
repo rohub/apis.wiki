@@ -1020,10 +1020,6 @@ S: HTTP/1.1 204 No Content
 ```
 </pre>
 == Link Relations ==
-<blockquote>
-<sub> :warning: '''A missing link ''' <br/>
-As Graham pointed out below, we miss a link from the ROs collection (/ROs/) to individual ROs (/ROs/ro_id/). For simplicity, I'd suggest using ore:aggregates for that.</sub>
-</blockquote>
 
 === service:ros ===
 Full URI is http://purl.org/ro/service/ro/ros. It links the service (service description) with the collection of ROs.
