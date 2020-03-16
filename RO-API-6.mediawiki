@@ -47,7 +47,7 @@ S: ...
 </pre>
 The response format may be an RDF file or a list of URIs.
 === Create a new Research Object ===
-The Research Object id can be any string. If this id is already in use, 409 Conflict will be returned.
+The Research Object id can be any string. If this id is already in use a postfix "-1", "-2",..., "-n" will be added to make the id unique.
 <pre>
 ```HTTP
 C: POST /ROs/ HTTP/1.1
