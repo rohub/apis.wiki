@@ -33,6 +33,7 @@ The service is based on the research object evolution model.
 == API Usage==
 <blockquote>
 <sub> :exclamation: '''URIs here are all examples - not fixed by API'''</sub>
+</blockquote>
 
 If a client wants to create a copy of an RO (i.e. a snapshot), the steps are:
 
