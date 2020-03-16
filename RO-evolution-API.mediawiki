@@ -263,10 +263,10 @@ S:        roevo:snapshotedAtTime "2012-05-07T09:18:48.056Z"^^<http://www.w3.org/
 
 ===Assign DOI===
 TO DO
-==acquireDOIforRO_job==
+====acquireDOIforRO_job====
 TO DO
 
-==getJob==
+====getJob====
 TO DO
 
 ==Link relations==
