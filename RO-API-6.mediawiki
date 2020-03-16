@@ -131,9 +131,9 @@ S: }
 It's possible to upload to a server an existing RO. Once server receives a zip with an existing RO, server unpacks and processes the given artifact in a background process  in a few simple steps:
 
 1. Look for the .ro/manifest.rdf. If not found, 400 Bad Request is returned.
-1. Create the RO.
-1. Scan for each resource aggregated in the RO and add it to the RO.
-1. If there is anything else in the zip which was not aggregated, log it but don't return error.
+2. Create the RO.
+3. Scan for each resource aggregated in the RO and add it to the RO.
+4. If there is anything else in the zip which was not aggregated, log it but don't return error.
 
 User receives link to the operation status object as a server response. Status object contains information about process status, the final uri of processed RO and possible error messages if an error occurred. Status object knows how many resources were submitted and how many of them were already processed by server.
 <pre>
