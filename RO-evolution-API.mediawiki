@@ -322,7 +322,7 @@ It is assumed that the service implementing this API will share the authorizatio
 
 ==References==
 [[RO evolution|http://linkeddata4.dia.fi.upm.es:8087/wiki/display/docs/RO+evolution|RO evolution]] - RO evolution model
-
+[[Digital Object Identifier|https://en.wikipedia.org/wiki/Digital_object_identifier|DOI]] - Digital Object Identifier
 ==To Be discussed==
 From the identification & Versioning page, would it be sensible the following approach for identification of ROs:
 
