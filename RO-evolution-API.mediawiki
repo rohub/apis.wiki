@@ -261,6 +261,9 @@ S:        roevo:snapshotedAtTime "2012-05-07T09:18:48.056Z"^^<http://www.w3.org/
 *Copies are not having all the evolution information, such as previousVersion. Only a link to the RO from which it was copied, is kept.
 </blockquote>
 
+===Assign DOI===
+TO DO
+
 ==Link relations==
 From the service description, the client may use the following links to find the service resources:
 
