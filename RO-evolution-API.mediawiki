@@ -33,11 +33,6 @@ The service is based on the research object evolution model.
 == API Usage==
 <blockquote>
 <sub> :exclamation: '''URIs here are all examples - not fixed by API'''</sub>
-</blockquote>
-<blockquote>
-<sub>:warning: '''Piotr''' <br/>
-At this moment I would suggest that the URIs for all types of ROs have the same format and leave introducing special URI forms for a second step.</sub>
-</blockquote>
 
 If a client wants to create a copy of an RO (i.e. a snapshot), the steps are:
 
