@@ -264,6 +264,27 @@ S:        roevo:snapshotedAtTime "2012-05-07T09:18:48.056Z"^^<http://www.w3.org/
 ===Get DOI for the RO===
 TO DO
 
+An example for acquiring a DOI for RO.
+<pre>
+$ curl -v -X POST -G  -d ro=http://sandbox.rohub.org/rodl/ROs/ROToolkit_ro2018-snapshot/ http://sandbox.rohub.org/rodl/evo/doi/
+*   Trying 150.254.186.237:80...
+* TCP_NODELAY set
+* Connected to sandbox.rohub.org (150.254.186.237) port 80 (#0)
+> POST /rodl/evo/doi/?ro=http://sandbox.rohub.org/rodl/ROs/ROToolkit_ro2018-snapshot/ HTTP/1.1
+> Host: sandbox.rohub.org
+> User-Agent: curl/7.68.0
+> Accept: */*
+>
+* Mark bundle as not supporting multiuse
+< HTTP/1.1 200 OK
+< Date: Mon, 16 Mar 2020 10:31:13 GMT
+< Server: Apache/2.4.6 (CentOS) OpenSSL/1.0.2k-fips mod_wsgi/3.4 Python/2.7.5
+< Content-Type: application/json
+< Access-Control-Allow-Origin: *
+< Transfer-Encoding: chunked
+<
+https://mds.datacite.org/metadata/10.24424/ro-id.byjqpaviqa* Connection #0 to host sandbox.rohub.org left intact
+</pre>
 
 ==Link relations==
 From the service description, the client may use the following links to find the service resources:
