@@ -262,7 +262,7 @@ S:        roevo:snapshotedAtTime "2012-05-07T09:18:48.056Z"^^<http://www.w3.org/
 </blockquote>
 
 ===Get DOI for the RO===
-TO DO
+Resource Objects can be assigned DOI (Digital Object Identifier) numbers, which are persistent and not changable publication identifiers.
 
 An example for acquiring a DOI for RO.
 <pre>
