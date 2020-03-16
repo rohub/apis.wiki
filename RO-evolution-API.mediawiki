@@ -3,7 +3,7 @@ __TOC__
 == Goals ==
 The goals of this API are:
 
-* Enable the creation of different types ROs (Live, Snapshot, Archived)
+* Enable the creation of different types ROs (Live, Snapshot, Archived, Fork)
 * Mechanism to "clone" an RO from an internal RO, external RO resource, external non-RO content.
 * Retrieve the evolution provenance of an RO, including the direct evolution (e.g., priorVersion) and contributions (e.g., derivedFrom, originalSource, etc.) 
 * Retrieve list of snapshots, archived ROs.
@@ -298,7 +298,7 @@ The evolution service description is an RDF file that contains URI templates for
 The commands to copy a research object use a JSON object to store the operation parameters. JSON schema:
 
 *<code>copyfrom:</code> URI of the research object that will be copied. 
-*<code>type:</code> Type of the new research object. Allowed values are "live", "SNAPSHOT", "ARCHIVE".
+*<code>type:</code> Type of the new research object. Allowed values are "live", "SNAPSHOT", "ARCHIVE", "FORK".
 *<code>deepcopy:</code> aggregated resources that should be copied with their content. Default is "<code>uri-prefix": ["ro_URI"]</code>, where <code>ro_URI</code> is the URI of the copyfrom research object, which resolves to all resources that have the RO URI as their prefix.
 **<code>uri-list:</code> a list of URIs of aggregated resources
 **<code>uri-prefix:</code> a list of URI prefixes of aggregated resources
