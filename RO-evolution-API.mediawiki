@@ -263,6 +263,11 @@ S:        roevo:snapshotedAtTime "2012-05-07T09:18:48.056Z"^^<http://www.w3.org/
 
 ===Assign DOI===
 TO DO
+==acquireDOIforRO_job==
+TO DO
+
+==getJob==
+TO DO
 
 ==Link relations==
 From the service description, the client may use the following links to find the service resources:
