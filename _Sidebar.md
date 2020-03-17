@@ -10,3 +10,4 @@
 * [[Notification API]]
 * [[User Management API]]
 * [[Access Control API]]
+* [[Comments API]]
