@@ -55,7 +55,7 @@ PUT -H "Content-Type: application/json" http://beta.rohub.org/comments/api/comme
 </pre>
 
 ## Deleting comments
-###Deleting comment 
+### Deleting comment 
 <pre>
 DELETE http://beta.rohub.org/comments/api/comments/{id}/
 </pre> 
