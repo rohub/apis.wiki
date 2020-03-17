@@ -1,7 +1,7 @@
 # Comments API
 Comments API is responsible for collecting and managing user comments.
 
-## Creating comment
+## Creating comments
 Send following JSON message in order to create comment: 
 <pre>
 { "text":"", "authorName":"", "resource" : "", "parentHash":"" } 
@@ -37,18 +37,18 @@ Get first level comments associated with particular ro, the one without parent c
 GET -H "Accept: application/json" /api/comments/search/ro{?ro,page,size,sort} 
 </pre>
 
-## Voting
-Vote comment UP
+## Voting for comments
+### Vote comment UP
 <pre> 
 PUT -H "Accept: application/json" /api/comments/{comment_id}/voteup
 </pre>
  
-Vote comment DOWN
+### Vote comment DOWN
 <pre> 
 PUT -H "Accept: application/json" /api/comments/{comment_id}/votedown 3.8 Get thread GET -H "Accept: application/json" /api/comments/{comment_id}/thread
 </pre>
  
-### Updating comment 
+## Updating comments 
 New comment text must be send as JSON in request body
 <pre> 
 PUT -H "Content-Type: application/json" http://beta.rohub.org/comments/api/comments/{id} eg: curl -v -X PUT -H "Content-Type: application/json" --data-asci "{"text":"it must have text"}" http://beta.rohub.org/comments/api/comments/71 
