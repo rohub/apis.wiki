@@ -1,4 +1,4 @@
-= Admin API =
+__TOC__
 == admin ==
 TO DO
 == service/enrichment ==
