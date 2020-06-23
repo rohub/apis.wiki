@@ -1,13 +1,23 @@
 __TOC__
-== admin ==
+== admin/ ==
 TO DO
-== service/enrichment ==
+== accesscontrol/synchronize/==
 TO DO
-== service/callback ==
+== solr/reindex/ ==
 TO DO
-== service/test ==
+== monitor/all ==
 TO DO
-== service/solr ==
+== force-delete ==
 TO DO
-== sparql ==
+== preservation/id/synchronize ==
+TO DO
+== service/enrichment/ ==
+TO DO
+== service/callback/ ==
+TO DO
+== service/test/ ==
+TO DO
+== service/solr/ ==
+TO DO
+== sparql/ ==
 TO DO
