@@ -11,3 +11,4 @@
 * [[User Management API]]
 * [[Access Control API]]
 * [[Comments API]]
+* [[Admin API]]
