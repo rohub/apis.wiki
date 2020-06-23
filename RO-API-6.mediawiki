@@ -1020,8 +1020,9 @@ S: HTTP/1.1 204 No Content
 ```
 </pre>
 === Social issues ===
-ROs/{ro_id}/favourite
-ROs/{ro_id}/rating
+ROs/{ro_id}/favourite/
+TO DO
+ROs/{ro_id}/rating/
 TO DO
 
 == Link Relations ==
