@@ -9,7 +9,8 @@ curl -v -X POST -H "Authorization: Bearer d2ZhZG1pbjp3ZmFkbWluISEh" http://sandb
 </pre>
 
 == monitor/all ==
-TO DO
+Reschedules all monitoring jobs.
+
 == force-delete ==
 In case of any problems with deleting ROs in standard mode it is possible to force deleting using admin privileges. Authorized admin user can delete one or more Resource Objects.
 
