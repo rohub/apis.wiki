@@ -8,7 +8,24 @@ TO DO
 == monitor/all ==
 TO DO
 == force-delete ==
-TO DO
+In case of any problems with deleting ROs in standard mode it is possible to force deleting using admin privileges. Authorized admin user can delete one or more Resource Objects.
+
+<pre>
+curl -v -X POST -H 'Authorization: Bearer d2ZhZG1pbjp3ZmFkbWluISEh' -H 'Content-Type: text/uri-list' -d '@list1' http://sandbox.rohub.org/rodl/admin/force-delete
+</pre>
+
+<pre>
+curl -v -X POST -H 'Authorization: Bearer d2ZhZG1pbjp3ZmFkbWluISEh' -H 'Content-Type: text/uri-list' -d '@/Users/rap/Downloads/resources-for-testing-curl-rohub/list1' http://sandbox.rohub.org/rodl/admin/force-delete
+python /Users/rap/Downloads/resources-for-testing-curl-rohub/force-delete-rohub.py 
+</pre>
+
+Working with /Users/rap/Downloads/resources-for-testing-curl-rohub/list2.txt deletes multiple Resource Objects.
+
+<pre>
+curl -v -X POST -H 'Authorization: Bearer d2ZhZG1pbjp3ZmFkbWluISEh' -H 'Content-Type: text/uri-list' -d '@/Users/rap/Downloads/resources-for-testing-curl-rohub/list1' http://beta.rohub.org/rodl-sandbox/admin/force-delete
+</pre>
+
+
 == preservation/id/synchronize ==
 TO DO
 == service/enrichment/ ==
