@@ -20,4 +20,12 @@ TO DO
 == service/solr/ ==
 TO DO
 == sparql/ ==
-TO DO
+Provides possibility of execution a spaqrl query. 
+
+curl -v -X POST http://beta.rohub.org/rodl-sandbox/sparql/ -d query="describe <http://beta.rohub.org/rodl-sandbox/ROs/ra-1/>"
+
+curl -v -X POST -H "Accept: application/rdf+xml" http://beta.rohub.org/rodl-sandbox/sparql/ \
+-d query="\
+select * where { \
+<http://beta.rohub.org/rodl-sandbox/ROs/ra-1/> ?p ?o \
+} "
