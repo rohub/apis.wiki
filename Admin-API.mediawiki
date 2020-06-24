@@ -5,7 +5,7 @@ TO DO
 TO DO
 == solr/reindex/ ==
 <pre>
-curl -v -X POST -H "Authorization: Bearer ZXNiOmF5WjNTd2tuU1FiNg==" http://sandbox.rohub.org/rodl/service/solr/reindex-ro/?ro=http://sandbox.rohub.org/rodl/ROs/cde-448/
+curl -v -X POST -H "Authorization: Bearer d2ZhZG1pbjp3ZmFkbWluISEh" http://sandbox.rohub.org/rodl/admin/solr/reindex/
 </pre>
 
 == monitor/all ==
