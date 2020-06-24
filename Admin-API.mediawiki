@@ -32,9 +32,19 @@ curl -v -X POST -H 'Authorization: Bearer d2ZhZG1pbjp3ZmFkbWluISEh' -H 'Content-
 == preservation/id/synchronize ==
 TO DO
 == service/enrichment/ ==
-TO DO
+<pre>
+curl -v -X POST -H "Authorization: Bearer cm9kbGNsaWVudDpnd2IzYWtDR1lJYw==" http://beta.rohub.org/rodl-sandbox/service/enrichment/?ro=http://beta.rohub.org/rodl-sandbox/ROs/LandMonitoring_Change_Detecting/
+</pre>
+
+<pre>
+curl -v -X POST -H "Authorization: Bearer cm9kbGNsaWVudDpnd2IzYWtDR1lJYw==" http://beta.rohub.org/rodl-sandbox/service/enrichment/?ro=http://beta.rohub.org/rodl-sandbox/ROs/LMCD/
+</pre>
+
 == service/callback/ ==
-TO DO
+<pre>
+curl -v -X POST -H "Content-Type: text/plain" -H "Authorization: Bearer ZW5yaWNobWVudDpIODZjMzV3eWdDRHZ1Zw==" --data-asci "this is an example annotation"  http://beta.rohub.org/rodl-sandbox/service/callback?nonce=3f4f0f40-4714-4a81-adc0-787c784340f3
+</pre>
+
 == service/test/ ==
 TO DO
 == service/solr/ ==
