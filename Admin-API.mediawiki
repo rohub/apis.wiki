@@ -4,7 +4,10 @@ TO DO
 == accesscontrol/synchronize/==
 TO DO
 == solr/reindex/ ==
-TO DO
+<pre>
+curl -v -X POST -H "Authorization: Bearer ZXNiOmF5WjNTd2tuU1FiNg==" http://sandbox.rohub.org/rodl/service/solr/reindex-ro/?ro=http://sandbox.rohub.org/rodl/ROs/cde-448/
+</pre>
+
 == monitor/all ==
 TO DO
 == force-delete ==
