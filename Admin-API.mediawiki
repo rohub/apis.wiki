@@ -1,9 +1,11 @@
 __TOC__
-== admin/ ==
-TO DO
+
 == accesscontrol/synchronize/==
-TO DO
+Checks if data of the Resource Object is valid and there is no inconsictencies in it.
+
 == solr/reindex/ ==
+Forces regeneration of SolR index.
+
 <pre>
 curl -v -X POST -H "Authorization: Bearer d2ZhZG1pbjp3ZmFkbWluISEh" http://sandbox.rohub.org/rodl/admin/solr/reindex/
 </pre>
@@ -32,6 +34,7 @@ curl -v -X POST -H 'Authorization: Bearer d2ZhZG1pbjp3ZmFkbWluISEh' -H 'Content-
 
 == preservation/id/synchronize ==
 TO DO
+
 == service/enrichment/ ==
 Calls external service which assigns metadata to the Resource Object.
 
@@ -50,8 +53,14 @@ curl -v -X POST -H "Content-Type: text/plain" -H "Authorization: Bearer ZW5yaWNo
 
 == service/test/ ==
 TO DO
+
 == service/solr/ ==
-TO DO
+Forces regeneration of SolR index data for specified Resource Object.
+
+<pre>
+curl -v -X POST -H "Authorization: Bearer ZXNiOmF5WjNTd2tuU1FiNg==" http://sandbox.rohub.org/rodl/service/solr/reindex-ro/?ro=http://sandbox.rohub.org/rodl/ROs/VSM_TAV_Etna_1993_97/
+</pre>
+
 == sparql/ ==
 Provides possibility of execution a spaqrl query. 
 <pre>
