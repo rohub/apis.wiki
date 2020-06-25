@@ -33,6 +33,8 @@ curl -v -X POST -H 'Authorization: Bearer d2ZhZG1pbjp3ZmFkbWluISEh' -H 'Content-
 == preservation/id/synchronize ==
 TO DO
 == service/enrichment/ ==
+Calls external service which assigns metadata to the Resource Object.
+
 <pre>
 curl -v -X POST -H "Authorization: Bearer cm9kbGNsaWVudDpnd2IzYWtDR1lJYw==" http://beta.rohub.org/rodl-sandbox/service/enrichment/?ro=http://beta.rohub.org/rodl-sandbox/ROs/LandMonitoring_Change_Detecting/
 </pre>
