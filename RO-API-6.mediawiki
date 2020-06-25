@@ -1020,10 +1020,18 @@ S: HTTP/1.1 204 No Content
 ```
 </pre>
 === Social issues ===
-ROs/{ro_id}/favourite/
-TO DO
-ROs/{ro_id}/rating/
-TO DO
+==== "Liking" Resource Objects ====
+Using this method it is possible to "like" the Resource Object.
+
+==== Rating Resource Objects ====
+It gives the possibility to vote for Resource Object and assign it a grade.
+
+<pre>
+curl -v -X PUT -H "Content-Type: application/json" -H "Accept: application/json" -H "Authorization: Bearer stefan_token" --data-asci "{\"vote\":\"2\"}" http://beta.rohub.org/rodl-sandbox/ROs/basic/rating/
+{
+ "vote":"2"
+}
+</pre>
 
 == Link Relations ==
 
