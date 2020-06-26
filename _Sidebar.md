@@ -12,3 +12,4 @@
 * [[Access Control API]]
 * [[Comments API]]
 * [[Admin API]]
+* [[Opensearch API]]
