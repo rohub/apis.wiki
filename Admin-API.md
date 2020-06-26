@@ -33,7 +33,7 @@ curl -v -X POST -H 'Authorization: Bearer d2ZhZG1pbjp3ZmFkbWluISEh' -H 'Content-
 
 
 == preservation/id/synchronize ==
-TO DO
+????
 
 == service/enrichment/ ==
 Calls external service which assigns metadata to the Resource Object.
@@ -52,7 +52,7 @@ curl -v -X POST -H "Content-Type: text/plain" -H "Authorization: Bearer ZW5yaWNo
 </pre>
 
 == service/test/ ==
-TO DO
+????
 
 == service/solr/ ==
 Forces regeneration of SolR index data for specified Resource Object.
