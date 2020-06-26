@@ -1,0 +1,29 @@
+= Opensearch service API =
+Interface of the Opensearch API is trivial. It consists of only one operation accepting string query. It is format of queries which is important here. 
+== Examples ==
+<pre>
+http://www.rohub.org/opensearch/?q=*TestKml*
+
+http://www.rohub.org/opensearch/?g=POLYGON((54.988883+17.995071,53.915907+13.820267,50.915416+14.391556,48.602314+23.026810,50.414032+24.367142,54.315162+23.949661,54.988883+17.995071))
+
+http://www.rohub.org/opensearch/?g=POLYGON((-9.46810488250398%2055.8983850922716,8.10463421016954%2055.8983850922716,25.6773733028431%2055.8983850922716,25.6773733028431%2035.8103659152524,8.10463421016954%2035.8103659152524,-9.46810488250398%2035.8103659152524,-9.46810488250398%2055.8983850922716))&count=60
+ 
+ 
+ 
+http://www.rohub.org/opensearch/?q=creator:%22Generation%20Service%22%20AND%20property_http\:\/\/purl.org\/pav\/authoredBy:*962c8d007e1638179aa4c2fd45017fd5&count=500
+http://www.rohub.org/opensearch/?q=property_http\:\/\/www.acsys.it\/everest%23vrc:%22INGV%22&count=500
+ 
+http://www.rohub.org/opensearch/?q=property_http\:\/\/www.acsys.it\/everest%23vrc:supersites[&count=10&startIndex=20]
+
+http://www.rohub.org/opensearch/?q=property_http\:\/\/www.acsys.it\/everest%23vrc:supersites+AND+property_http\:\/\/www.w3.org\/1999\/02\/22-rdf-syntax-ns%23type:*BibliographyResearchObject
+
+http://www.rohub.org/opensearch/?q=property_http\:\/\/www.acsys.it\/everest%23vrc:(INGV+OR+supersites)
+
+http://www.rohub.org/opensearch/?q=creator:"Stefano Salvi" (exact)
+
+http://www.rohub.org/opensearch/?q=creator:"*Stefano Salvi*"
+</pre>
+
+== See also ==
+* https://en.wikipedia.org/wiki/OpenSearch
+* http://www.rohub.org/opensearch/description.xml
