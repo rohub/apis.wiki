@@ -28,7 +28,7 @@ python /Users/rap/Downloads/resources-for-testing-curl-rohub/force-delete-rohub.
 Working with /Users/rap/Downloads/resources-for-testing-curl-rohub/list2.txt deletes multiple Resource Objects.
 
 <pre>
-curl -v -X POST -H 'Authorization: Bearer d2ZhZG1pbjp3ZmFkbWluISEh' -H 'Content-Type: text/uri-list' -d '@/Users/rap/Downloads/resources-for-testing-curl-rohub/list1' http://beta.rohub.org/rodl-sandbox/admin/force-delete
+curl -v -X POST -H 'Authorization: Bearer d2ZhZG1pbjp3ZmFkbWluISEh' -H 'Content-Type: text/uri-list' -d '@/Users/rap/Downloads/resources-for-testing-curl-rohub/list1' http://sandbox.rohub.org/rodl/admin/force-delete
 </pre>
 
 
@@ -39,16 +39,16 @@ curl -v -X POST -H 'Authorization: Bearer d2ZhZG1pbjp3ZmFkbWluISEh' -H 'Content-
 Calls external service which assigns metadata to the Resource Object.
 
 <pre>
-curl -v -X POST -H "Authorization: Bearer cm9kbGNsaWVudDpnd2IzYWtDR1lJYw==" http://beta.rohub.org/rodl-sandbox/service/enrichment/?ro=http://beta.rohub.org/rodl-sandbox/ROs/LandMonitoring_Change_Detecting/
+curl -v -X POST -H "Authorization: Bearer cm9kbGNsaWVudDpnd2IzYWtDR1lJYw==" http://sandbox.rohub.org/rodl/service/enrichment/?ro=http://sandbox.rohub.org/rodl/ROs/LandMonitoring_Change_Detecting/
 </pre>
 
 <pre>
-curl -v -X POST -H "Authorization: Bearer cm9kbGNsaWVudDpnd2IzYWtDR1lJYw==" http://beta.rohub.org/rodl-sandbox/service/enrichment/?ro=http://beta.rohub.org/rodl-sandbox/ROs/LMCD/
+curl -v -X POST -H "Authorization: Bearer cm9kbGNsaWVudDpnd2IzYWtDR1lJYw==" http://sandbox.rohub.org/rodl/service/enrichment/?ro=http://sandbox.rohub.org/rodl/ROs/LMCD/
 </pre>
 
 == service/callback/ ==
 <pre>
-curl -v -X POST -H "Content-Type: text/plain" -H "Authorization: Bearer ZW5yaWNobWVudDpIODZjMzV3eWdDRHZ1Zw==" --data-asci "this is an example annotation"  http://beta.rohub.org/rodl-sandbox/service/callback?nonce=3f4f0f40-4714-4a81-adc0-787c784340f3
+curl -v -X POST -H "Content-Type: text/plain" -H "Authorization: Bearer ZW5yaWNobWVudDpIODZjMzV3eWdDRHZ1Zw==" --data-asci "this is an example annotation"  http://sandbox.rohub.org/rodl/service/callback?nonce=3f4f0f40-4714-4a81-adc0-787c784340f3
 </pre>
 
 == service/test/ ==
@@ -73,13 +73,13 @@ Output could be obtained in different formats. It is similar with input query fo
 
 
 <pre>
-curl -v -X POST http://beta.rohub.org/rodl-sandbox/sparql/ -d query="describe <http://beta.rohub.org/rodl-sandbox/ROs/ra-1/>"
+curl -v -X POST http://sandbox.rohub.org/rodl/sparql/ -d query="describe <http://sandbox.rohub.org/rodl/ROs/ra-1/>"
 </pre>
 
 <pre>
-curl -v -X POST -H "Accept: application/rdf+xml" http://beta.rohub.org/rodl-sandbox/sparql/ \
+curl -v -X POST -H "Accept: application/rdf+xml" http://sandbox.rohub.org/rodl/sparql/ \
 -d query="\
 select * where { \
-<http://beta.rohub.org/rodl-sandbox/ROs/ra-1/> ?p ?o \
+<http://sandbox.rohub.org/rodl/ROs/ra-1/> ?p ?o \
 }"
 </pre>
