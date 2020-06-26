@@ -1,6 +1,6 @@
 __TOC__
 == / ==
-Serves information about the service (name, description, version, etc.)
+Serves information about the service (name, description, version, etc.). Output can be plain text or Turtle.
 
 == accesscontrol/synchronize/==
 Checks if data of the Resource Object is valid and there is no inconsictencies in it.
