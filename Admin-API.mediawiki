@@ -62,7 +62,16 @@ curl -v -X POST -H "Authorization: Bearer ZXNiOmF5WjNTd2tuU1FiNg==" http://sandb
 </pre>
 
 == sparql/ ==
-Provides possibility of execution a spaqrl query. 
+Provides possibility of execution a SPARQL query. 
+
+Output could be obtained in different formats. It is similar with input query format. 
+* XML
+* JSON
+* RDF
+* Turtle
+
+
+
 <pre>
 curl -v -X POST http://beta.rohub.org/rodl-sandbox/sparql/ -d query="describe <http://beta.rohub.org/rodl-sandbox/ROs/ra-1/>"
 </pre>
