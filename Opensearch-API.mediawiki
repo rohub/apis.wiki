@@ -1,5 +1,9 @@
 = Opensearch service API =
-Interface of the Opensearch API is trivial. It consists of only one operation accepting string query. It is format of queries which is important here. 
+Interface of the Opensearch API is trivial. It consists of only one operation accepting string query. It is format of queries which is important here.
+<pre> 
+opensearch/
+</pre>
+
 == Examples ==
 <pre>
 http://www.rohub.org/opensearch/?q=*TestKml*
